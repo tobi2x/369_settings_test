@@ -1,0 +1,16 @@
+{
+  "name": "grabdocs-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test:e2e": "NODE_ENV=test jest --runInBand --testTimeout=40000"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3",
+    "jest": "^30.2.0",
+    "puppeteer": "^24.29.1"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
