@@ -7,6 +7,7 @@ require("dotenv").config();
 const USERNAME = process.env.GRABDOCS_USERNAME;
 const PASSWORD = process.env.GRABDOCS_PASSWORD;
 const OTP_CODE = process.env.GRABDOCS_OTP_BYPASS;
+const SLOW_MO = Number(process.env.SLOW_MO || 80);
 
 // ---- Screenshot Directory ----
 const SCREENSHOT_DIR = 'screenshots_grab_docs';
@@ -45,6 +46,7 @@ describe('GrabDocs Settings: Preferences (E2E)', () => {
 
     browser = await puppeteer.launch({
       headless: false,
+      slowMo: SLOW_MO,
       args: ['--start-maximized', '--no-sandbox', '--disable-setuid-sandbox'],
       defaultViewport: null,
     });
